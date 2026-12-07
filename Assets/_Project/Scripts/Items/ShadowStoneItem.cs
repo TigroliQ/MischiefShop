@@ -92,5 +92,6 @@ public class ShadowStoneItem : PickupItem
         ReleaseSmokeTrail();
 
         gameObject.SetActive(false);
+        Destroy(gameObject);
     }
 }

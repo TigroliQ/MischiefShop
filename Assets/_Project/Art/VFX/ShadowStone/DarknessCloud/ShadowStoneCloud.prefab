@@ -205,3 +205,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VFXAutoDestroy
   lifetime: 12
+  darknessVolume: {fileID: 615711428695064006}
+  fadeOutDuration: 3
